@@ -1,0 +1,2 @@
+Open C++ file -> Click Terminal in utility bar -> Configure Defualt Build Task -> Select "C/C++: clang++ build active file"
+Click run in utility bar -> Add configuration -> Select "lldb" -> In "args" change last to "${fileDirname}/${fileBasenameNoExtension}"
